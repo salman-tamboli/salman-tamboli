@@ -12,7 +12,7 @@
 - 🌱 I'm currently learning **Agentic AI, AI automation, data analytics, and vibe coding**
 - 💬 Ask me about **SEO, GEO, AI search visibility, keyword research, technical SEO, WordPress, and marketing automation**
 - 📍 Based in **Pune, India**
-- 📫 How to reach me: **[info@digitalarise.com](mailto:info@digitalarise.com)**
+- 📫 How to reach me: **[tambolisalman7@gmail.com](mailto:tambolisalman7@gmail.com)**
 - 🌐 Explore my work: **[digitalarise.com](https://digitalarise.com)** · **[getallanswer.com](https://getallanswer.com)** · **[wiseaiguide.com](https://wiseaiguide.com)**
 
 <br clear="right" />
