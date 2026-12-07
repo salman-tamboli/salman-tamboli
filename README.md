@@ -1,12 +1,13 @@
 <h1 align="left">Hi 👋, I'm Salman Tamboli</h1>
 
-<h3 align="left">SEO & AI Digital Marketer | GEO Automation Specialist | Founder of Digital Arise</h3>
+<h3 align="left">Senior SEO & AEO Expert at Stanventures | SEO & AI Digital Marketer</h3>
 
 <p align="left">
   <img align="right" src="./assets/salman-tamboli.jpg" alt="Salman Tamboli" width="300" />
 </p>
 
-- 🔭 I'm currently building **[Digital Arise](https://digitalarise.com)** — an AI-driven SEO agency helping businesses get found in Google and AI search
+- 🔭 I'm currently working as a **Senior SEO and AEO Expert at Stanventures**
+- 💼 I previously worked as an **SEO Manager at Digital Arise**
 - 🤖 I'm currently working on **AI Citation Stealer**, **AI agents**, and **SEO automation workflows**
 - 🌱 I'm currently learning **Agentic AI, AI automation, data analytics, and vibe coding**
 - 💬 Ask me about **SEO, GEO, AI search visibility, keyword research, technical SEO, WordPress, and marketing automation**
@@ -62,7 +63,6 @@
 
 - 🧠 **[Social Second Brain](https://github.com/salman-tamboli/social-second-brain)** — an automated system that turns saved Facebook and Instagram posts into a searchable Notion knowledge vault
 - 📈 **[AI Citation Stealer](https://cite.digitalarise.com/)** — tracking how businesses are cited and recommended in AI search
-- 🚀 **[Digital Arise](https://digitalarise.com)** — automated, AI-driven SEO for businesses that want visibility in Google and AI answers
 
 ---
 
